@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>Confirmation inscription</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="modele_confirmation_inscription.css">
+</head>
+
+<body>
+
+	<h2 class="creation">Confirmation de création de compte</h2>
+
+	<div class="confirmation">
+		<p>
+			Votre compte a bien été créé. Notez bien votre pseudo :
+			<em>{{ pseudo }}</em>
+			et votre mot de passe :
+			<em>{{ password }}</em>
+		</p>
+	</div>
+
+	<div class="lien">
+		<p>
+			Cliquez sur le lien ci-dessous pour revenir à la page d'accueil pour vous identifier.
+		</p>
+	</div>
+	<a href="/req_demarer">Revenir à la page d'accueil</a>
+</body>
+
+</html>

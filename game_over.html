@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME OVER</title>
+    <link rel="stylesheet" href="game_over.css">
+</head>
+<body>
+    <div class="background-container">
+        <img src="images/game_over.jpg" alt="Background Image" class="background-image">
+    </div>
+
+    <p class="history">
+        Le tueur est toujours inconnu. Tentez à nouveau de le démasquer.
+    </p>
+
+    <div class="button-container">
+        <div class="inventaire-btn">
+            <form action="/the-lost/req_afficher_histoire_du_jeu2" method="get">
+                <button class="ui-btn">Rejouer</button>
+            </form>
+        </div>
+
+        <div class="inventaire-btn">
+            <form action="/the-lost/req_indentifier" method="get">
+                <button class="ui-btn">Quitter</button>
+            </form>
+        </div>
+    </div>
+    
+</body>
+</html>

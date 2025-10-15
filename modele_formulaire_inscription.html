@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Formulaire inscription</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="modele_formulaire_inscription.css">
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    
+    <h2>Formulaire de création de compte</h2>
+  
+    
+    {{ erreur | safe }}
+
+    <div class="inscription">
+        <form action="/req_inscrire" method="GET">
+            <label>Pseudo :</label>
+            <input type="text" name="pseudo" value="{{ pseudo }}">
+            <br />
+            <label>Mot de passe :</label>
+            <input type="text" name="password" value="">
+            <br />
+            <button name="action" value="creer">Créer compte</button>
+        </form>
+    </div>
+</body>
+
+</html>

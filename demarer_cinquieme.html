@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Bienvenue dans le Bureau </title>
+    <link rel="stylesheet" href="demarer_cinquieme.css">
+</head>
+ 
+<body>
+   
+    <div class="background-container">
+ 
+        <img src="images/house_int3.jpg" alt ="Maison abandone" class="background-image">
+ 
+        {% if afficher_bousole %}
+        <form action="req_bousole" method="get">
+            <button class="hidden-object" style="top: 527px; left: 850px; transform: rotate(300deg)" name="bousole"
+                value="bousole"><img src="images/bousole.png" width="15px"></button>
+        </form>
+        {% endif %}
+ 
+        {% if afficher_globe %}
+        <form action="/req_globe" method="get">
+            <button class="hidden-object" style="top: 500px; left: 200px;" name="globe" value="globe"><img
+                    src="images/globe.png" width="45px"></button>
+        </form>
+        {% endif %}
+ 
+        {% if afficher_marin %}
+        <form action="/req_marin" method="get">
+            <button class="hidden-object" style="top: 390px; left: 945px; transform: rotate(270deg)" name="marin"
+                value="marin"><img src="images/marin.png" width="50px"></button>
+        </form>
+        {% endif %}
+ 
+ 
+        {% if afficher_telescope %}
+        <form action="/req_telescope" method="get">
+            <button class="hidden-object" style="top: 576px; left: 1250px; transform: rotate(240deg)" name="telescope"
+                value="telescope"><img src="images/telescope.png" width="37px"></button>
+        </form>
+        {% endif %}
+ 
+        <!-- AFFICHAGE DU BOUTTON INVENTAIRE -->
+        <div class="inventaire-btn">
+            <form action="/req_afficher_inventaire" method="get">
+                <button class="ui-btn">Inventaire</button>
+            </form>
+        </div>
+<<<<<<< HEAD
+
+        <div class="salon-btn">
+            <form action="/req_debuter_troisieme" method="get">
+                <button class="ui-btn">salon</button>
+            </form>
+            
+            <form action="/req_debuter_quatrieme1" method="get">
+                <button class="ui-btn">Chambre</button>
+             </form>
+        </div>
+
+=======
+ 
+       
+ 
+>>>>>>> 0ff58cd9d165fea2893b35e7c9e0d024f0131696
+        <!-- AFFICHAGE DES MESSAGES D'OBJET -->
+        {% if message_marin %}
+        <div class="objet">
+            <p class="msg">
+                Vous avez trouvé un indice caché : Félicitations, tu as découvert un nouvel indice :une roue de bateau
+ 
+            </p>
+            <div class="montrer">
+                <img src="images/marin.png" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_cinquieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+ 
+        {% if message_globe %}
+        <div class="objet">
+            <p class="msg" style="top: center; left: center;">
+                Félicitations, tu as trouvé un nouvel indice : un globe .
+            </p>
+            <div class="montrer">
+                <img src="images/globe.png" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_cinquieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+ 
+        {% if message_telescope %}
+        <div class="objet">
+            <p class="msg">
+                Bravo ! Tu as découvert un nouvel indice : une torche.
+            <div class="montrer">
+                <img src="images/telescope.png" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_cinquieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+    </div>
+ 
+    {% if message_bousole %}
+    <div class="objet">
+        <p class="msg">
+            Bravo ! Tu as découvert un nouvel indice : une boussole.
+        <div class="montrer">
+            <img src="images/bousole.png" width="80px" class="hd">
+        </div>
+    </div>
+    <div class="fermer">
+        <form action="/req_debuter_cinquieme" method="get">
+            <button name="exit" value="exit">Fermer</button>
+        </form>
+    </div>
+    {% endif %}
+</body>
+ 
+</html>
+ 
+<div class="salon">
+    <form action="/req_debuter_troisieme" method="get">
+        <button name="suivant" value="suivant">salon</button>
+    </form>
+</div>
+ 
+<div class="chambre">
+    <form action="/req_debuter_quatrieme" method="get">
+        <button name="suivant" value="suivant">chambre</button>
+    </form>
+</div>
+ 

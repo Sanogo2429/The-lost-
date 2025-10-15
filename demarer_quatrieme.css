@@ -1,0 +1,185 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+.background-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.background-image {
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.hidden-object {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    border-radius: 50%; /* Pour avoir des objets en forme de cercle */
+    cursor: pointer;
+    opacity: 0.5; /* Légèrement transparent pour montrer qu'ils sont cachés */
+    background-color: transparent;
+    border: none;
+}
+
+/* Optionnel : styles pour révéler les objets lorsqu'ils sont survolés */
+.hidden-object:hover {
+    opacity: 1;
+}
+
+.inventaire-btn {
+    position: fixed;
+    top: 50px;
+    right: 20px;
+}
+
+.ui-btn {
+    cursor: pointer;
+    border-radius: 5px;
+    color: rgb(219, 218, 218);
+    border-style: solid;
+    background-color: black;
+    border-color: rgb(219, 218, 218);
+    width: 150px;
+    height: 40px;
+    transition: 0.2s ease;
+    text-transform: uppercase;
+    border-width: 2px;
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 2px;
+    gap: 50px;
+}
+
+.ui-btn:hover {
+    color: rgb(247, 247, 247);
+    background-color: rgb(201, 147, 31);
+    border-color: rgb(201, 147, 31);
+    text-shadow: 0 0 10px red, 0 0 20px red, 0 0 30px red;
+    box-shadow: 0 0 10px red, 0 0 20px red, 0 0 30px red, 0 0 40px red;
+    font-size: 20px;
+    width: 169px;
+    height: 50px;
+    letter-spacing: 3px;
+}
+
+.ui-btn:active {
+    width: 150px;
+    height: 38px;
+    letter-spacing: 0px;
+}
+
+.message {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #1a1a1a;
+    border: 3px solid #ff6347;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.8); /* Rouge comme du sang */
+    color: white;
+    width: 1000px; /* Pour que la largeur s'ajuste automatiquement */
+    height: 120px;
+    font-size: 22px;
+}
+
+.btn {
+    margin-left: 1100px;
+    margin-top: 600px;
+}
+
+.suivant {
+    cursor: pointer;
+    border-radius: 5px;
+    color: rgb(219, 218, 218);
+    border-style: solid;
+    background-color: black;
+    border-color: rgb(219, 218, 218);
+    width: 150px;
+    height: 40px;
+    transition: 0.2s ease;
+    text-transform: uppercase;
+    border-width: 2px;
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 2px;
+    gap: 50px;
+    text-align: center;
+}
+
+.suivant:hover {
+    color: rgb(247, 247, 247);
+    background-color: rgb(201, 147, 31);
+    border-color: rgb(201, 147, 31);
+    text-shadow: 0 0 10px red, 0 0 20px red, 0 0 30px red;
+    box-shadow: 0 0 10px red, 0 0 20px red, 0 0 30px red, 0 0 40px red;
+    font-size: 20px;
+    width: 169px;
+    height: 50px;
+    letter-spacing: 3px;
+}
+
+.suivant:active {
+    width: 150px;
+    height: 38px;
+    letter-spacing: 0px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.msg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(-50%);
+    background-color: #1a1a1a;
+    border: 3px solid #ff6347;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.8); /* Rouge comme du sang */
+    color: white;
+    width: 400px; /* Pour que la largeur s'ajuste automatiquement */
+    height: 120px;
+    font-size: 22px;
+    margin-left: 400px;
+    margin-top: -80px;
+}
+
+.montrer {
+    border: white;
+    width: 100px;
+    height: 80px;
+    background-color: white;
+    margin-left: 185px;
+    margin-top: -288px;
+}
+
+.hd {
+    margin-left: 10px;
+    margin-top: 8px;
+}
+
+.fermer {
+    margin-left: -200px;
+    margin-top: 200px;
+}

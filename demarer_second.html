@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debut de la partie dans le salon</title>
+    <link rel="stylesheet" href="demarer.css">
+</head>
+
+<body>
+
+    <div class="background-container">
+        <img src="images/house_int6.jpg" alt="Maison Abandonnée" class="background-image">
+        <button class="hidden-object" style="top: 630px; left: 390px; transform: rotate(300deg)"><img
+                src="images/couteau.png" width="50px"></button>
+        <button class="hidden-object" style="top: 400px; left: 855px;"><img src="images/hand_blood.png"
+                width="50px"></button>
+        <button class="hidden-object" style="top: 690px; left: 1410px; transform: rotate(270deg)"><img
+                src="images/clef.gif" width="50px"></button>
+        <div class="message">
+            {{ message }}
+            <p> {{ second }} </p>
+        </div>
+
+        <div class="btn">
+            <form action="/req_debuter_troisieme" method="get">
+                <button class="suivant">Jouer</button>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Accueil</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="modele_acceuil.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <p class="thelost">THE LOST</p>
+
+    {{ erreur }}
+        <div class="inscription">
+        <form action="/req_identifier" method="GET">
+            <input type="text" name="pseudo" value="{{ pseudo }}">
+            <br />
+            <input type="password" name="password" value="">
+            <br />
+            <input type="submit" name="action" value="Se connecter">
+        </form>
+        <form action="req_inscrire">
+            <input type="submit" name="action" value="crée un compte" class="btn-create-account">
+        </form>
+    </div>
+
+
+</body>
+
+</html>

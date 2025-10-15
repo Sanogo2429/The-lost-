@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>piece2</title>
+    <link rel="stylesheet" href="demarer_quatrieme.css">
+</head>
+
+<body>
+    <div class="background-container">
+
+        <!-- AFFICHAGE DE L'IMAGE DE LA PIECE (LE BACKGROUND) -->
+        <img src="images/house_int2.jpeg" alt="Maison Abandonnée" class="background-image">
+
+        <!-- L'AFFICHAGE DES OBJETS SUR L'IMAGE DE LA PIECE -->
+        {% if afficher_cravate %}
+        <form action="req_cravte" method="get">
+            <button class="hidden-object" style="top: 630px; left: 390px; transform: rotate(300deg)" name="cravate"
+                value="cravate"><img src="images/cravte.png" width="50px"></button>
+        </form>
+        {% endif %}
+
+        {% if afficher_alcool %}
+        <form action="/req_alcool" method="get">
+            <button class="hidden-object" style="top: 400px; left: 855px;" name="alcool" value="alcool"><img
+                    src="images/alcool.png" width="50px"></button>
+        </form>
+        {% endif %}
+
+        {% if afficher_machine %}
+        <form action="/req_machine" method="get">
+            <button class="hidden-object" style="top: 690px; left: 1410px; transform: rotate(270deg)" name="machine"
+                value="machine"><img src="images/machine.png" width="50px"></button>
+        </form>
+        {% endif %}
+
+        {% if afficher_horloge %}
+        <form action="/req_horloge" method="get">
+            <button class="hidden-object" style="top: 690px; left: 1410px; transform: rotate(270deg)" name="horloge"
+                value="horloge"><img src="images/horloge.png" width="50px"></button>
+        </form>
+        {% endif %}
+
+        <!-- AFFICHAGE DU BOUTON INVENTAIRE -->
+        <div class="inventaire-btn">
+            <form action="/req_afficher_inventaire" method="get">
+                <button class="ui-btn">Inventaire</button>
+            </form>
+        </div>
+
+        <div class="salon-btn">
+            <form action="/req_debuter_troisieme" method="get">
+                <button class="ui-btn">salon</button>
+            </form>
+        </div>
+        <div class="bureau-btn">
+            <form action="/req_debuter_cinquieme" method="get">
+                <button class="ui-btn">Bureau</button>
+            </form>
+        </div>
+
+
+
+        <!-- AFFICHAGE DES MESSAGES D'OBJET -->
+        {% if message_cravate %}
+        <div class="objet">
+            <p class="msg">
+                Vous avez trouvé un indice caché : Félicitations, tu as découvert un nouvel indice ! Voici une cravate
+                tachée de sang.
+            </p>
+            <div class="montrer">
+                <img src="images/cravte.png" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_quatrieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+
+        {% if message_alcool %}
+        <div class="objet">
+            <p class="msg">
+                Félicitations, tu as trouvé un nouvel indice ! Voici une bouteille d'alcool qui pourrait cacher plus
+                qu'un simple liquide. Examine-la de près pour découvrir son rôle dans cette énigme.
+            </p>
+            <div class="montrer">
+                <img src="images/alcool.png" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_quatrieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+
+        {% if message_machine %}
+        <div class="objet">
+            <p class="msg">
+                Bravo ! Tu as découvert un nouvel indice : une machine. Cette machine pourrait avoir plus à révéler que
+                l'heure. Examine-la attentivement, chaque détail peut être crucial pour comprendre cette affaire.
+            </p>
+            <div class="montrer">
+                <img src="images/machine.png" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_quatrieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+
+        {% if message_horloge %}
+        <div class="objet">
+            <p class="msg">
+                Bravo ! Tu as découvert un nouvel indice : une montre. Cette montre pourrait avoir plus à révéler que
+                l'heure. Examine-la attentivement, chaque détail peut être crucial pour comprendre cette affaire.
+            </p>
+            <div class="montrer">
+                <img src="images/horloge.png" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_quatrieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+
+    </div>
+</body>
+</html>

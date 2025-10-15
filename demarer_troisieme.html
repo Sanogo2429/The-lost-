@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debut de la partie dans le salon</title>
+    <link rel="stylesheet" href="demarer.css">
+</head>
+
+<body>
+    <div class="background-container">
+
+        <!-- AFFICHAGE DE L'IMAGE DE LA PIECE (LE BACKGROUND) -->
+        <img src="images/house_int6.jpg" alt="Maison Abandonnée" class="background-image">
+
+        <!-- L'AFFICHAGE DES OBJETS SUR L'IMAGE DE LA PIECE -->
+        {% if afficher_couteau  %}
+        
+        <form action="req_couteau" method="get">
+            <button class="hidden-object" style="top: 630px; left: 390px; transform: rotate(300deg)" name="couteau"
+                value="couteau"><img src="images/couteau.png" width="50px"></button>
+        </form>
+        {% endif %}
+
+        {% if afficher_hand %}
+        <form action="/req_hand" method="get">
+            <button class="hidden-object" style="top: 400px; left: 855px;" name="hand" value="hand"><img
+                    src="images/hand_blood.png" width="50px"></button>
+        </form>
+        {% endif %}
+
+        {% if afficher_clef %}
+        <form action="/req_clef" method="get">
+            <button class="hidden-object" style="top: 690px; left: 1410px; transform: rotate(270deg)" name="clef"
+                value="clef"><img src="images/clef.gif" width="50px"></button>
+        </form>
+        {% endif %}
+
+        <!-- AFFICHAGE DU BOUTTON INVENTAIRE -->
+        <div class="inventaire-btn">
+            <form action="/req_afficher_inventaire" method="get">
+                <button class="ui-btn">Inventaire</button>
+            </form>
+        </div>
+
+        <div class="bureau-btn">
+            <form action="/req_debuter_cinquieme" method="get">
+                <button class="ui-btn">Bureau</button>
+            </form>
+        </div>
+        <div class="chambre-btn">
+            <form action="/req_debuter_quatrieme1" method="get">
+                <button class="ui-btn">Chambre</button>
+            </form>
+        </div>
+
+
+        <!-- AFFICHAGE DES MESSAGES D'OBJET -->
+        {% if message_couteau %}
+        <div class="objet">
+            <p class="msg">
+                Vous avez trouvé un indice caché : un couteau taché de sang. Cet objet mystérieux pourrait détenir des
+                secrets essentiels pour résoudre notre quête. Examinez-le attentivement et utilisez-le à bon escient
+                pour découvrir les vérités cachées et avancer dans votre aventure.
+            </p>
+            <div class="montrer">
+                <img src="images/couteau.png" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_troisieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+
+        {% if message_hand %}
+        <div class="objet">
+            <p class="msg">
+                vous avez decouvert une empreinte de sang. Examinez les environs attentivement, cette trace pourrait
+                bien vous menez à un indice crucial pour avancer dans votre enquête.
+            </p>
+            <div class="montrer">
+                <img src="images/hand_blood.png" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_troisieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+
+        {% if message_clef %}
+        <div class="objet">
+            <p class="msg">
+                Félicitations! vous avez découvert la clé qui vous permet d'accéder à la chambre suivante.
+            </p>
+            <div class="montrer">
+                <img src="images/clef.gif" width="80px" class="hd">
+            </div>
+        </div>
+        <div class="fermer">
+            <form action="/req_debuter_troisieme" method="get">
+                <button name="exit" value="exit">Fermer</button>
+            </form>
+        </div>
+        {% endif %}
+    </div>
+        
+
+</body>
+
+</body>
+
+</html>

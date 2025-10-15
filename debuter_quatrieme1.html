@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>piece2</title>
+    <link rel="stylesheet" href="demarer_quatrieme.css">
+</head>
+
+<body>
+   
+
+    <div class="background-container">
+        <img src="images/house_int2.jpeg" alt="Maison Abandonnée" class="background-image">
+        <button class="hidden-object" style="top: 700px; left: 30px; transform: rotate(3deg)"><img
+                src="images/alcool.png" width="50px"></button>
+        <button class="hidden-object" style="top: 400px; left: 855px;"><img src="images/cravte.png"
+                width="50px"></button>
+        <button class="hidden-object" style="top: 690px; left: 1410px; transform: rotate(270deg)"><img
+                src="images/machine.png" width="50px"></button>
+        <button class="hidden-object" style="top: 700px; left: 390px; transform: rotate(3deg)"><img
+                src="images/horloge.png" width="50px"></button>
+        <div class="message">
+
+            {{ message }}
+            <p> {{ second }} </p>
+
+        </div>
+
+        <div class="btn">
+            <form action="/req_debuter_quatrieme" method="get">
+                <button class="suivant">Jouer</button>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

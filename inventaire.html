@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="inventaire.css">
+</head>
+
+<body>
+    <audio {{ controls }} src="audios/horror-background-atmosphere-6-199279.mp3"></audio>
+
+    <div class="grid-container">
+        <div class="grid-item">
+            {% for item in inventaire3 %}
+            <img src="images/{{item.img}}" width="80px"> 
+            {% endfor %} 
+        </div>
+                                                         
+        <div class="grid-item">
+            {% for item in inventaire1 %}
+            <img src="images/{{item.img}}" width="80px"> 
+            {% endfor %}
+        </div>
+
+        <div class="grid-item">
+            {% for item in inventaire2 %}
+            <img src="images/{{item.img}}" width="80px"> 
+            {% endfor %}
+        </div>
+
+        <div class="grid-item">
+            {% for item in inventaire4 %}
+            <img src="images/{{item.img}}" width="80px"> 
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire5 %}
+            <img src="images/{{item.img}}" width="80px"> 
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire6 %}
+            <img src="images/{{item.img}}" width="80px"> 
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire7 %}
+            <img src="images/{{item.img}}" width="80px"> 
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire8 %}
+            <img src="images/{{item.img}}" width="80px">
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire9 %}
+            <img src="images/{{item.img}}" width="80px">
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire10 %}
+            <img src="images/{{item.img}}" width="80px">
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire11 %}
+            <img src="images/{{item.img}}" width="80px">
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire %}
+            {{ item[11] }}
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire %}
+            {{ item[12] }}
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire %}
+            {{ item[13] }}
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire %}
+            {{ item[14] }}
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire %}
+            {{ item[15] }}
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire %}
+            {{ item[16] }}
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire %}
+            {{ item[17] }}
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire %}
+            {{ item[18] }}
+            {% endfor %}
+        </div>
+        <div class="grid-item">
+            {% for item in inventaire %}
+            {{ item[19] }}
+            {% endfor %}
+        </div>
+
+    </div>
+
+    <div class="placer">
+        <form action="/req_retour">
+            <button class="ui-btn">Retour</button>
+        </form>
+    </div>
+
+</body>
+
+</html>
